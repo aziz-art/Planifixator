@@ -1,0 +1,7 @@
+[
+  { "Name": "Gym Red", "Background": "#0B0D13", "Surface": "#151925", "Accent": "#FF4D5E", "Accent2": "#FF9A55", "Text": "#F7F8FC", "Muted": "#A3ADC2" },
+  { "Name": "Midnight Focus", "Background": "#0A0B1C", "Surface": "#151933", "Accent": "#9A8CFF", "Accent2": "#3DD9E3", "Text": "#F5F6FF", "Muted": "#A9B1D0" },
+  { "Name": "Forest Calm", "Background": "#09120F", "Surface": "#13201B", "Accent": "#4ED08A", "Accent2": "#D4E67E", "Text": "#F2F8F4", "Muted": "#A3B9AC" },
+  { "Name": "Ocean Blue", "Background": "#08121C", "Surface": "#112334", "Accent": "#3DB8FF", "Accent2": "#5EEAD4", "Text": "#F3F8FD", "Muted": "#A1B6CA" },
+  { "Name": "Warm Minimal", "Background": "#17130F", "Surface": "#251F1A", "Accent": "#F2A650", "Accent2": "#F4DBAE", "Text": "#FFF8EE", "Muted": "#BDB0A1" }
+]

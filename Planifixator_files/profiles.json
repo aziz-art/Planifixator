@@ -1,0 +1,74 @@
+[
+  {
+    "Name": "Developer",
+    "FocusMinutes": 50,
+    "BreakMinutes": 10,
+    "LongBreakEvery": 4,
+    "LongBreakMinutes": 20,
+    "Description": "Balanced coding and desk-work routine"
+  },
+  {
+    "Name": "Deep Work",
+    "FocusMinutes": 90,
+    "BreakMinutes": 15,
+    "LongBreakEvery": 3,
+    "LongBreakMinutes": 25,
+    "Description": "Long uninterrupted work blocks"
+  },
+  {
+    "Name": "Pomodoro",
+    "FocusMinutes": 25,
+    "BreakMinutes": 5,
+    "LongBreakEvery": 4,
+    "LongBreakMinutes": 15,
+    "Description": "Short structured focus sessions"
+  },
+  {
+    "Name": "Study",
+    "FocusMinutes": 45,
+    "BreakMinutes": 10,
+    "LongBreakEvery": 3,
+    "LongBreakMinutes": 20,
+    "Description": "Study sessions with regular resets"
+  },
+  {
+    "Name": "Gaming",
+    "FocusMinutes": 55,
+    "BreakMinutes": 5,
+    "LongBreakEvery": 0,
+    "LongBreakMinutes": 15,
+    "Description": "Gentle reminders during long gaming sessions"
+  },
+  {
+    "Name": "Office Work",
+    "FocusMinutes": 50,
+    "BreakMinutes": 10,
+    "LongBreakEvery": 4,
+    "LongBreakMinutes": 20,
+    "Description": "For administrative and office work"
+  },
+  {
+    "Name": "Screen Care",
+    "FocusMinutes": 40,
+    "BreakMinutes": 5,
+    "LongBreakEvery": 3,
+    "LongBreakMinutes": 15,
+    "Description": "Frequent short screen and posture breaks"
+  },
+  {
+    "Name": "Writing",
+    "FocusMinutes": 45,
+    "BreakMinutes": 10,
+    "LongBreakEvery": 3,
+    "LongBreakMinutes": 20,
+    "Description": "For writing, research, and creative work"
+  },
+  {
+    "Name": "Custom",
+    "FocusMinutes": 50,
+    "BreakMinutes": 10,
+    "LongBreakEvery": 0,
+    "LongBreakMinutes": 20,
+    "Description": "Set your own routine"
+  }
+]
