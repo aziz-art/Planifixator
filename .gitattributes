@@ -1,0 +1,15 @@
+# Planifixator: hand out the files Windows runs with the same line endings as the tested release ZIP.
+# Install_Planifixator.bat uses labels (goto done / :done), and batch files with LF-only line endings can misbehave.
+# The files are stored once, with LF, in the repository; Git converts them when it writes them out
+# (a clone on Windows, git archive, and GitHub's "Download ZIP" which is built from an archive).
+* text=auto
+*.bat text eol=crlf
+Planifixator_files/Install_Planifixator.ps1 text eol=crlf
+Planifixator_files/Uninstall_Planifixator.ps1 text eol=crlf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.ico binary
+*.png binary
+*.gif binary
+*.webp binary
